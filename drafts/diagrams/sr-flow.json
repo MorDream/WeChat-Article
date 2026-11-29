@@ -1,0 +1,11 @@
+{
+  "title": "一场会话里它做的四件事",
+  "width": 860,
+  "font_scale": 1.6,
+  "nodes": [
+    {"title": "先体检", "sub": "丢哪类题"},
+    {"title": "读内部", "sub": "比两堆状态"},
+    {"title": "改权重", "sub": "写代码改数"},
+    {"title": "自己判", "sub": "不行就撤", "accent": true}
+  ]
+}

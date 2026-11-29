@@ -1,0 +1,16 @@
+{
+  "type": "compare",
+  "width": 640,
+  "font_scale": 1.5,
+  "left": {
+    "label": "以前",
+    "title": "别人来改",
+    "points": ["大模型改小的", "或者人写规则", "改完还得重训"]
+  },
+  "right": {
+    "label": "这篇",
+    "title": "自己改自己",
+    "points": ["读自己的数", "写代码改几个", "跑前向验一遍"],
+    "accent": true
+  }
+}
