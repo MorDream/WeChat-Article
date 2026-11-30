@@ -1,0 +1,27 @@
+{
+  "type": "compare",
+  "width": 700,
+  "font_scale": 1.45,
+  "left": {
+    "label": "人工剪",
+    "title": "一个下午",
+    "points": [
+      "原片先看两遍",
+      "手抄时间码",
+      "一句句压字幕",
+      "手动改成竖屏"
+    ],
+    "accent": false
+  },
+  "right": {
+    "label": "它来剪",
+    "title": "七分钟",
+    "points": [
+      "贴一条链接",
+      "勾要发平台",
+      "等它自己切",
+      "下载或再改"
+    ],
+    "accent": true
+  }
+}
