@@ -1,0 +1,25 @@
+{
+  "type": "compare",
+  "width": 640,
+  "font_scale": 1.5,
+  "left": {
+    "label": "熄火",
+    "title": "全部停下来",
+    "points": [
+      "训练全停",
+      "谁都不许发",
+      "没人这么干"
+    ],
+    "accent": false
+  },
+  "right": {
+    "label": "踩刹车",
+    "title": "边走边验",
+    "points": [
+      "训练照做",
+      "跨步先停下",
+      "这次就是它"
+    ],
+    "accent": true
+  }
+}
