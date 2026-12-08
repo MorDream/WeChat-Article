@@ -1,0 +1,16 @@
+{
+  "type": "compare",
+  "width": 640,
+  "font_scale": 1.5,
+  "left": {
+    "label": "主流框架",
+    "title": "替它想好",
+    "points": ["三千字规矩", "二十件工具", "超时写死", "九成自动压"]
+  },
+  "right": {
+    "label": "Freehand",
+    "title": "让它自己来",
+    "points": ["两百词说明", "一把终端", "超时自定", "历史自己删"],
+    "accent": true
+  }
+}
