@@ -1,0 +1,23 @@
+{
+  "width": 860,
+  "font_scale": 1.3,
+  "nodes": [
+    {
+      "title": "存快照",
+      "sub": "先记下这一刻"
+    },
+    {
+      "title": "跑管道",
+      "sub": "box|cut|bevel"
+    },
+    {
+      "title": "体检",
+      "sub": "四项不变量"
+    },
+    {
+      "title": "交付",
+      "sub": "坏了就退回",
+      "accent": true
+    }
+  ]
+}
