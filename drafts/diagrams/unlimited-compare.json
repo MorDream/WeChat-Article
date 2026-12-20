@@ -1,0 +1,16 @@
+{
+  "type": "compare",
+  "width": 640,
+  "font_scale": 1.5,
+  "left": {
+    "label": "传统描摹",
+    "title": "照着像素描",
+    "points": ["一圈一圈描边", "文字变成曲线", "改字等于重画"]
+  },
+  "right": {
+    "label": "Unlimited SVG",
+    "title": "看懂再分层",
+    "points": ["先分清前后景", "按图层写代码", "改一层就行"],
+    "accent": true
+  }
+}
