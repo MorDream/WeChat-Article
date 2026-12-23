@@ -1,0 +1,16 @@
+{
+  "type": "compare",
+  "width": 640,
+  "font_scale": 1.5,
+  "left": {
+    "label": "旧接口",
+    "title": "只会吐位姿",
+    "points": ["每轮一个位姿", "测量靠工具", "动作一条条给"]
+  },
+  "right": {
+    "label": "PRIME",
+    "title": "先写再动手",
+    "points": ["每轮自己写码", "报错还能再改", "路径自己算"],
+    "accent": true
+  }
+}
