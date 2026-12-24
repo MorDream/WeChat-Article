@@ -1,0 +1,10 @@
+{
+  "width": 1000,
+  "font_scale": 1.8,
+  "title": "24 层权重，跑出 32 层的深度",
+  "nodes": [
+    {"title": "入口 8 层", "sub": "先把描述读进去"},
+    {"title": "核心跑两遍", "sub": "还是那 8 层权重", "accent": true},
+    {"title": "出口 8 层", "sub": "再写出音乐 token"}
+  ]
+}
