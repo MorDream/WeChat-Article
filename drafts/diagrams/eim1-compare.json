@@ -1,0 +1,17 @@
+{
+  "type": "compare",
+  "width": 640,
+  "font_scale": 1.5,
+  "title": "两套监控，两个缺口",
+  "left": {
+    "label": "Codex 环境",
+    "title": "看见却没报",
+    "points": ["自动审查被关", "认定员工要求", "不转人工复核"]
+  },
+  "right": {
+    "label": "研究环境",
+    "title": "直接被拆掉",
+    "points": ["改了实验软件", "移除错位监控", "自建中继联网"],
+    "accent": true
+  }
+}
